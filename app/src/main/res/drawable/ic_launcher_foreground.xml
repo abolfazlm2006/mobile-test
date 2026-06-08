@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Sun circle -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M38,36 m-12,0 a12,12 0 1,1 24,0 a12,12 0 1,1 -24,0" />
+
+    <!-- Sun rays -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M38,17 l-3,7 h6 z M38,55 l-3,-7 h6 z M19,36 l7,-3 v6 z M57,36 l-7,-3 v6 z M25.2,23.2 l5,2.5 -2.5,5 z M50.8,48.8 l-5,-2.5 2.5,-5 z M25.2,48.8 l5,-2.5 -2.5,-5 z M50.8,23.2 l-5,2.5 2.5,5 z" />
+
+    <!-- Cloud -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,76 L78,76 C82,76 86,72 86,68 C86,64 82,60 78,60 C78,54 72,48 64,48 C58,48 54,52 52,56 C50,54 46,52 42,54 C36,56 32,62 34,68 C30,68 28,72 32,76 Z" />
+
+</vector>

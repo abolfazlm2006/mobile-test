@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#FF6F00</color>
+
+    <!-- Sunny gradient -->
+    <color name="sunny_start">#FF8F00</color>
+    <color name="sunny_end">#1565C0</color>
+
+    <!-- Cloudy gradient -->
+    <color name="cloudy_start">#546E7A</color>
+    <color name="cloudy_end">#263238</color>
+
+    <!-- Rainy gradient -->
+    <color name="rainy_start">#1A237E</color>
+    <color name="rainy_end">#0D1B2A</color>
+
+    <!-- Night gradient -->
+    <color name="night_start">#1A1A2E</color>
+    <color name="night_end">#0F0F23</color>
+
+    <!-- Snow gradient -->
+    <color name="snow_start">#78909C</color>
+    <color name="snow_end">#37474F</color>
+
+    <!-- Storm gradient -->
+    <color name="storm_start">#1B0000</color>
+    <color name="storm_end">#0D0D1A</color>
+
+    <!-- Default gradient -->
+    <color name="default_start">#1976D2</color>
+    <color name="default_end">#0D47A1</color>
+</resources>

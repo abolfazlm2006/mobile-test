@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">آب‌وهوا ایران</string>
+    <string name="search_city_hint">جستجوی شهر...</string>
+    <string name="humidity">رطوبت</string>
+    <string name="wind">باد</string>
+    <string name="pressure">فشار هوا</string>
+    <string name="visibility">دید</string>
+    <string name="feels_like">دمای احساسی</string>
+    <string name="forecast_title">پیش‌بینی ۵ روزه</string>
+    <string name="weather_icon">آیکون آب‌وهوا</string>
+    <string name="error">خطا در دریافت اطلاعات آب‌وهوا</string>
+    <string name="error_network">خطا در اتصال به اینترنت</string>
+    <string name="meter_per_second">متر/ثانیه</string>
+    <string name="hpa">هکتوپاسکال</string>
+    <string name="km">کیلومتر</string>
+</resources>
