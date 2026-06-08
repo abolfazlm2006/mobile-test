@@ -42,7 +42,7 @@ import retrofit2.Response;
 public class MainActivity extends AppCompatActivity {
 
     // ⚠️ کلید API خود را از openweathermap.org دریافت و جایگزین کنید
-    private static final String API_KEY = "YOUR_API_KEY_HERE";
+    private static final String API_KEY = "73a9bbe2eef7a840aea022d57e16d46a";
 
     private static final String[][] CITIES = {
             {"تهران", "Tehran"},
